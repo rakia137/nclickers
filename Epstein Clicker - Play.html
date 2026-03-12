@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+  <title>Epstein Clicker - Play</title>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="729f79f77c1e8f76b425dd14e9952eac5d86913b" content="729f79f77c1e8f76b425dd14e9952eac5d86913b">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <link href="./Epstein Clicker - Play_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Epstein Clicker - Play_files/styles.css">
+  <script defer="" src="./Epstein Clicker - Play_files/beacon.min.js.download" data-cf-beacon="{&quot;token&quot;: &quot;7d1f0469cf8f44e08da095b0bc5e9d8a&quot;}"></script>
+  <script async="" src="./Epstein Clicker - Play_files/f.txt" crossorigin="anonymous"></script>
+  <!-- Google Analytics -->
+  <script async="" src="./Epstein Clicker - Play_files/js"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-MVXGJXLC3C');
+  </script>
+</head>
+<body class="scanlines page">
+  <canvas id="neon-dots-bg" aria-hidden="true" width="1315" height="748"></canvas>
+
+  <div id="headerFixed">
+    <div id="tickerWrap" aria-label="stock ticker">
+      <div id="ticker">
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+        <span class="tickerItem">&nbsp;|&nbsp;epsteinclicker.com&nbsp;|&nbsp;Your&nbsp;Score&nbsp;:&nbsp;<span class="tickerScore">93,437,755,581,777,940,250,318,752,334,286.8</span>&nbsp;|&nbsp;</span>
+      </div>
+    </div>
+    <div class="topNav" role="navigation" aria-label="site navigation">
+      <a href="" target="_blank" rel="noopener noreferrer" class="navItem">epsteinclicker.com</a>
+      <a href="" class="navItem">HOME</a>
+      <a href="" class="navItem navCurrent">PLAY</a>
+      <a href="" class="navItem">SOCIAL</a>
+      <a href="" class="navItem">YOUR STATS</a>
+      <a href="" class="navItem">LEADERBOARD</a>
+    </div>
+  </div>
+
+  <!-- Idle / AFK overlay (pauses earning after 20 min of no interaction) -->
+  <div id="idleOverlay" role="dialog" aria-modal="true" aria-label="Are you still there?">
+    <div id="idleBox">
+      <h3>PAUSED — YOU STILL THERE?</h3>
+      <p>You were inactive for 20 minutes. The game is paused so auto-earning can't run in the background.</p>
+      <p>Click the button to resume.</p>
+      <div class="idleRow">
+        <button id="idleResumeBtn">I'M BACK</button>
+      </div>
+      <div class="footer" style="margin-top:10px; opacity:.75;">Tip: Leaving the tab or using scripts can trigger anti-cheat.</div>
+    </div>
+  </div>
+
+  <!-- Cheat Detection Popup -->
+  <div id="cheatOverlay" role="dialog" aria-modal="true" aria-label="Cheating Detected">
+    <div id="cheatBox">
+      <h3>⚠️ CHEATING DETECTED ⚠️</h3>
+      <div class="cheatMessage">YOU HAVE BEEN CAUGHT CHEATING!</div>
+      <p>Your score, leaderboard position, and all upgrades have been reset to ZERO.</p>
+      <p>Play fair or face the consequences!</p>
+      <button id="cheatAcknowledgeBtn">I UNDERSTAND</button>
+    </div>
+  </div>
+
+  <!-- Discord popup: first visit or 1000 clicks -->
+  <div id="discordOverlay" role="dialog" aria-modal="true" aria-label="Join Discord">
+    <div id="discordBox">
+      <p class="discordCloseHint">Close this tab</p>
+      <h3>JOIN DISCORD</h3>
+      <a id="discordJoinBtn" href="https://discord.gg/nXVUZXjQrn" target="_blank" rel="noopener noreferrer">JOIN DISCORD</a>
+    </div>
+  </div>
+
+  <div class="game-container">
+    <div class="pageWrap">
+      <div class="wrap">
+        <div class="title">Schultz clicker</div>
+        <div class="score">SCORE: <span id="score" style="font-size: 10px;">94,077,740,209,050,391,895,868,880,774,932.6</span></div>
+        <div class="sub">
+          PER CLICK: <span id="perClick">127,996,925,454,490,329,110,025,688,129,160</span>
+          &nbsp;|&nbsp;
+          AUTO / SEC: <span id="perSec">12,799,692,545,449,032,911,002,568,812,916.0</span>
+          &nbsp;|&nbsp;
+          UPGRADES: <span id="upgradeCount">3,859</span>
+        </div>
+        <div class="click-btn-wrap">
+          <img id="clickBtn" alt="Click" src="./Epstein Clicker - Play_files/click.png">
+        </div>
+        <div class="panel">
+          <h2>UPGRADES</h2>
+          <div id="shop"><div class="row"><div id="left_cursor"><b>Cursor</b><br>Owned: x305<br>+10 per click<br>Cost: $360,707,394,288,452,012,224,534,850,241,046</div><button id="btn_cursor" disabled="">BUY $360,707,394,288,452,012,224,534,850,241,046</button></div><div class="row"><div id="left_diddy"><b>Diddy Factory</b><br>Owned: x202<br>+25 per click<br>Cost: $830,993,282,064,128,160,478,380,564</div><button id="btn_diddy">BUY $830,993,282,064,128,160,478,380,564</button></div><div class="row"><div id="left_mega"><b>Mega Factory</b><br>Owned: x163<br>+50 per click<br>Cost: $26,330,595,067,923,453,583,281,686</div><button id="btn_mega">BUY $26,330,595,067,923,453,583,281,686</button></div><div class="row"><div id="left_oil"><b>Baby Oil Factory</b><br>Owned: x138<br>+150 per click<br>Cost: $38,736,058,993,525,001,309,219</div><button id="btn_oil">BUY $38,736,058,993,525,001,309,219</button></div><div class="row"><div id="left_degree"><b>Epstein Degree</b><br>Owned: x163<br>+400 per click<br>Cost: $140,440,204,318,135,748,807,747,520</div><button id="btn_degree">BUY $140,440,204,318,135,748,807,747,520</button></div><div class="row"><div id="left_nyc"><b>NYC Apartment</b><br>Owned: x151<br>+2,000 per click<br>Cost: $23,953,474,571,959,738,320,856,663</div><button id="btn_nyc">BUY $23,953,474,571,959,738,320,856,663</button></div><div class="row"><div id="left_mex"><b>Mexico House</b><br>Owned: x179<br>+15,000 per click<br>Cost: $641,011,359,526,457,289,349,317,324,199</div><button id="btn_mex">BUY $641,011,359,526,457,289,349,317,324,199</button></div><div class="row"><div id="left_island"><b>Epstein Island</b><br>Owned: x143<br>+80,000 per click<br>Cost: $65,135,858,112,584,902,515,840,546</div><button id="btn_island">BUY $65,135,858,112,584,902,515,840,546</button></div><div class="row"><div id="left_jet"><b>Gulfstream Jet</b><br>Owned: x109<br>+400,000 per click<br>Cost: $12,866,805,949,562,838,522,760</div><button id="btn_jet">BUY $12,866,805,949,562,838,522,760</button></div><div class="row"><div id="left_runway"><b>Private Island Runway</b><br>Owned: x154<br>+2,500,000 per click<br>Cost: $58,934,601,621,952,243,513,296,030,949</div><button id="btn_runway">BUY $58,934,601,621,952,243,513,296,030,949</button></div><div class="row"><div id="left_shell"><b>Shell Company Empire</b><br>Owned: x153<br>+15,000,000 per click<br>Cost: $261,931,562,964,161,503,213,495,406,380</div><button id="btn_shell">BUY $261,931,562,964,161,503,213,495,406,380</button></div><div class="row"><div id="left_offshore"><b>Offshore Money Network</b><br>Owned: x112<br>+100,000,000 per click<br>Cost: $7,914,291,953,646,179,059,526,284</div><button id="btn_offshore">BUY $7,914,291,953,646,179,059,526,284</button></div><div class="row"><div id="left_media"><b>Media Control Machine</b><br>Owned: x109<br>+750,000,000 per click<br>Cost: $24,125,261,252,126,854,222,711,808</div><button id="btn_media">BUY $24,125,261,252,126,854,222,711,808</button></div><div class="row"><div id="left_lobby"><b>Global Lobbying Force</b><br>Owned: x142<br>+5,000,000,000 per click<br>Cost: $3,216,585,695,732,985,037,765,288,638,651</div><button id="btn_lobby">BUY $3,216,585,695,732,985,037,765,288,638,651</button></div><div class="row"><div id="left_access"><b>Shadow Access Pass</b><br>Owned: x138<br>+40,000,000,000 per click<br>Cost: $7,747,294,037,417,215,193,399,722,340,635</div><button id="btn_access">BUY $7,747,294,037,417,215,193,399,722,340,635</button></div><div class="row"><div id="left_grid"><b>World Influence Grid</b><br>Owned: x129<br>+300,000,000,000 per click<br>Cost: $3,901,282,379,807,288,957,705,020,009,542</div><button id="btn_grid">BUY $3,901,282,379,807,288,957,705,020,009,542</button></div><div class="row"><div id="left_protocol"><b>Reality Protocol</b><br>Owned: x122<br>+2,500,000,000,000 per click<br>Cost: $3,978,228,833,230,011,558,172,554,903,444</div><button id="btn_protocol">BUY $3,978,228,833,230,011,558,172,554,903,444</button></div><div class="row"><div id="left_final"><b>The Untouchable</b><br>Owned: x138<br>+20,000,000,000,000 per click<br>Cost: $3,873,647,018,708,676,516,618,730,752,766,565</div><button id="btn_final" disabled="">BUY $3,873,647,018,708,676,516,618,730,752,766,565</button></div><div class="row"><div id="left_cabal"><b>The Cabal Engine</b><br>Owned: x126<br>+1,000,000,000,000,000 per click<br>Cost: $324,856,555,176,402,692,246,719,681</div><button id="btn_cabal">BUY $324,856,555,176,402,692,246,719,681</button></div><div class="row"><div id="left_sing"><b>Singularity Core</b><br>Owned: x154<br>+50,000,000,000,000,000 per click<br>Cost: $8,397,345,134,458,860,765,755,416,685,431</div><button id="btn_sing">BUY $8,397,345,134,458,860,765,755,416,685,431</button></div><div class="row"><div id="left_vault"><b>Black Vault Network</b><br>Owned: x143<br>+2,500,000,000,000,000,000 per click<br>Cost: $36,066,322,725,725,530,377,342,411,498,813</div><button id="btn_vault">BUY $36,066,322,725,725,530,377,342,411,498,813</button></div><div class="row"><div id="left_oracle"><b>Oracle Array</b><br>Owned: x133<br>+125,000,000,000,000,000,000 per click<br>Cost: $193,629,595,742,465,913,639,610,088,199,766</div><button id="btn_oracle" disabled="">BUY $193,629,595,742,465,913,639,610,088,199,766</button></div><div class="row"><div id="left_zeit"><b>Zeit Control</b><br>Owned: x120<br>+6,250,000,000,000,000,000,000 per click<br>Cost: $532,244,980,001,018,839,988,693,031,108,056</div><button id="btn_zeit" disabled="">BUY $532,244,980,001,018,839,988,693,031,108,056</button></div><div class="row"><div id="left_rift"><b>Rift Generator</b><br>Owned: x109<br>+312,500,000,000,000,000,000,000 per click<br>Cost: $2,285,974,782,564,549,964,431,560,359,080,772</div><button id="btn_rift" disabled="">BUY $2,285,974,782,564,549,964,431,560,359,080,772</button></div><div class="row"><div id="left_dynasty"><b>Dynasty Protocol</b><br>Owned: x101<br>+15,625,000,000,000,000,000,000,000 per click<br>Cost: $19,176,146,348,819,244,348,030,358,228,615,875</div><button id="btn_dynasty" disabled="">BUY $19,176,146,348,819,244,348,030,358,228,615,875</button></div><div class="row"><div id="left_omega"><b>Omega Directive</b><br>Owned: x84<br>+781,250,000,000,000,000,000,000,000 per click<br>Cost: $21,590,421,387,736,111,563,465,879,639,854,885</div><button id="btn_omega" disabled="">BUY $21,590,421,387,736,111,563,465,879,639,854,885</button></div><div class="row"><div id="left_eclipse"><b>Eclipse Authority</b><br>Owned: x75<br>+39,062,500,000,000,000,000,000,000,000 per click<br>Cost: $144,890,865,261,227,397,880,145,908,652,001,165</div><button id="btn_eclipse" disabled="">BUY $144,890,865,261,227,397,880,145,908,652,001,165</button></div><div class="row"><div id="left_godmode"><b>Godmode Override</b><br>Owned: x64<br>+1,953,125,000,000,000,000,000,000,000,000 per click<br>Cost: $622,301,527,786,114,170,714,406,405,377,852,856</div><button id="btn_godmode" disabled="">BUY $622,301,527,786,114,170,714,406,405,377,852,856</button></div></div>
+          <button id="resetBtn" class="danger">RESET</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="hiddenStubs" aria-hidden="true">
+      <span id="currentLevel">1000</span>
+      <span id="nextLevel">MAX</span>
+      <span id="levelProgress">100.0%</span>
+      <div id="progressBar" style="width: 100%;"></div>
+      <span id="rawClicks">85,543</span>
+      <span id="statPerClick">127,996,925,454,490,329,110,025,688,129,160</span>
+      <span id="statPerSec">12,799,692,545,449,032,911,002,568,812,916.0</span>
+      <span id="hoursPlayed">7.92</span>
+      <span id="sessionTime">00:00:03</span>
+    </div>
+  </div>
+
+  <footer class="siteFooter">
+    <a href="https://epsteinclicker.com/privacy.html">Privacy</a>
+    <span class="siteFooterSep">|</span>
+    <a href="https://epsteinclicker.com/terms.html">Terms</a>
+  </footer>
+
+  <script src="./Epstein Clicker - Play_files/neon-dots-bg.js.download"></script>
+  <script src="./Epstein Clicker - Play_files/discord-popup.js.download"></script>
+  <script src="./Epstein Clicker - Play_files/game.js.download"></script>
+  <script src="./Epstein Clicker - Play_files/ticker-lite.js.download"></script>
+
+
+<veepn-lock-screen><template shadowrootmode="open"><style>html{box-sizing:border-box;text-size-adjust:100%;word-break:normal;tab-size:4}*,:before,:after{background-repeat:no-repeat;box-sizing:border-box}:before,:after{text-decoration:inherit;vertical-align:inherit}*{padding:0;margin:0}hr{overflow:visible;height:0;color:inherit;border:0;border-top:1px solid}details,main{display:block}summary{display:list-item}small{font-size:80%}[hidden]{display:none!important}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underline dotted}a{background-color:transparent}a:active,a:hover{outline-width:0}code,kbd,pre,samp{font-family:monospace}pre{font-size:1em}b,strong{font-weight:bolder}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{border-color:inherit;text-indent:0}iframe{border-style:none}input{border-radius:0}[type=number]::-webkit-inner-spin-button,[type=number]::-webkit-outer-spin-button{height:auto}[type=search]{appearance:textfield;outline-offset:-2px}[type=search]::-webkit-search-decoration{appearance:none}textarea{overflow:auto;resize:vertical}button,input,optgroup,select,textarea{font:inherit;color:inherit}optgroup{font-weight:700}button{overflow:visible}button,select{text-transform:none}button,[type=button],[type=reset],[type=submit],[role=button]{cursor:pointer}button::-moz-focus-inner,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{border-style:none;padding:0}button,html [type=button],[type=reset],[type=submit]{appearance:auto}button,input,select,textarea{background-color:transparent;border-style:none}button:-moz-focusring,[type=button]::-moz-focus-inner,[type=reset]::-moz-focus-inner,[type=submit]::-moz-focus-inner{outline:1px dotted ButtonText}select{appearance:none}a:focus,button:focus,input:focus,select:focus,textarea:focus{outline-width:0}select::-ms-expand{display:none}select::-ms-value{color:currentcolor}legend{border:0;color:inherit;display:table;white-space:normal;max-width:100%}::-webkit-file-upload-button{appearance:auto;color:inherit;font:inherit}[disabled]{cursor:default}img{border-style:none}progress{vertical-align:baseline}[aria-busy=true]{cursor:progress}[aria-controls]{cursor:pointer}[aria-disabled=true]{cursor:default}ul,ol{list-style-type:none}figure{margin:0}@keyframes slide-in{0%{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}.gradient-blue{background:radial-gradient(106.41% 128.47% at 50.15% 128.47%,#23abff,#3066ff)}.gradient-green{background:radial-gradient(92.26% 118.88% at 50.15% .13%,#00c3c3,#00aab3)}.gradient-purple{background:radial-gradient(165.12% 115.56% at 50.15% .13%,#a15aff,#00a0eb)}.bg-blue{background-color:#f2f5ff}.bg-purple{background-color:#f7f0ff}.bg-green{background-color:#ebffed}.lock-screen{font-family:FigtreeVF,sans-serif;letter-spacing:normal;position:fixed;z-index:2147483638;right:24px;bottom:24px;width:327px;border-radius:24px;overflow:hidden;box-shadow:0 24px 32px #00000014;animation:slide-in .3s ease-in-out forwards}.lock-screen__content{position:relative;padding:24px 24px 64px}.lock-screen__close{position:absolute;top:16px;right:16px;width:24px;height:24px;display:flex;align-items:center;justify-content:center;opacity:.5}.lock-screen__label{height:26px;width:fit-content;border-radius:50px;background-color:#fff3;padding-inline:16px;display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;font-size:12px;line-height:18px;margin:-8px auto 16px}.lock-screen__title{color:#fff;text-align:center;font-size:20px;line-height:28px;font-weight:600;margin-bottom:8px}.lock-screen__description{color:#f5f6f7;text-align:center;font-size:14px;line-height:20px}.lock-screen__description b{font-weight:600}.lock-screen__card{position:relative;z-index:1;margin-top:-44px;background-color:#fff;border-radius:24px;padding:32px 20px 20px}.lock-screen__inner{margin-bottom:24px}.lock-screen__submit{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:16px;height:40px;width:100%;border-radius:12px;padding-inline:16px;background-color:#f70;color:#fff;margin-bottom:16px}.lock-screen__skip{display:flex;align-items:center;justify-content:center;font-size:14px;line-height:20px;color:#82829c;margin-inline:auto}.price-card{border:1px solid #f2f2fc;background:linear-gradient(254.14deg,#fafbff .04%,#f5f8ff 100.04%);border-radius:24px;padding:24px 28px}.price-card__label{color:#4a5764;text-align:center;font-size:14px;line-height:20px;text-transform:uppercase;margin-bottom:16px}.price-card__price{display:flex;justify-content:center;align-items:flex-start;column-gap:2px;margin-bottom:12px}.price-card__currency{color:#515478;font-size:18px;line-height:28px}.price-card__number{color:#14142a;text-align:center;font-size:64px;line-height:54px}.price-card__wrap{display:flex;flex-direction:column}.price-card__decimal{color:#515478;font-size:18px;line-height:28px;font-weight:600}.price-card__period{color:#515478;font-size:14px;line-height:20px;margin-top:-6px}.price-card__discount{position:relative;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.price-card__discount-divider{position:absolute;z-index:0;top:50%;left:0;width:100%;height:1px;background-color:#dbe2f9;transform:translateY(-50%)}.price-card__discount-icon{position:absolute;z-index:1;top:50%;left:50%;transform:translate(-50%,-50%)}.price-card__discount-text{position:relative;z-index:2;color:#fff;font-size:12px;font-weight:600;line-height:18px}.price-card__features{display:flex;align-items:center;justify-content:center;column-gap:16px}.price-card__feature{color:#222e3a;font-size:14px;line-height:20px;display:flex;align-items:center;gap:6px}.price-card__feature:before{content:"";display:block;width:4px;height:4px;background-color:#20df9e;border-radius:50%;flex-shrink:0}.features-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.features-list__item{display:flex;flex-direction:column;align-items:center;gap:6px}.features-list__icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center}.features-list__text{color:#293a53;text-align:center;font-size:16px;line-height:24px;letter-spacing:-.1px}</style></template><style>@font-face{font-family:FigtreeVF;src:url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2 supports variations"),url(chrome-extension://majdfhpaihoncoakbjgbdhglocklcgno/fonts/FigtreeVF.woff2) format("woff2-variations");font-weight:100 1000;font-display:swap}</style></veepn-lock-screen></body></html>
